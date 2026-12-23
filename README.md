@@ -35,14 +35,19 @@ The platform helps users manage their monthly salary, monitor expenses, plan sav
 
 It also provides AI-powered financial assistance and a facility to request guidance from a real financial analyst.
 
-## Core Modules
+## 🧩 Core Modules
 
-🧩 Core Modules
+| Module | Role | Key Capabilities |
+|---|---|---|
+| User Module | Registered User | Account registration and login, salary management, expense tracking, savings planning, financial dashboard and reports. |
+| Admin Module | System Administrator | Manage users, monitor system activities, manage financial analyst registrations, handle assistance requests and oversee platform operations. |
+| Assistant Module | AI & Financial Analyst | AI-powered financial guidance, expense analysis, budget suggestions, savings recommendations and connection with real financial analysts through assistance requests and booking. |
 
-Module| Role| Key Capabilities
-User| General User| Account registration and login, salary management, expense tracking, budget planning, savings goals, financial dashboard, charts and AI-powered financial assistance.
-Admin| System Administrator| User account management, financial assistant management, analyst verification, monitoring assistance requests, managing system information and overseeing platform activities.
-Financial Assistant| Financial Analyst| Analyst registration, profile management, availability status, receiving user assistance requests, consultation booking and providing personalized financial guidance.
+---
+
+
+
+
 
 ## AI Assistant
 
