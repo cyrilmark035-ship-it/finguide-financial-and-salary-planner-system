@@ -37,12 +37,12 @@ It also provides AI-powered financial assistance and a facility to request guida
 
 ## Core Modules
 
-| Module | Role | Key Capabilities |
-|---|---|---|
-| User Management | User | Registration, login and account management |
-| Salary & Expense | User | Income management and expense tracking |
-| Financial Planning | User | Budget planning, savings and financial reports |
-| Financial Assistance | User | AI support and financial analyst assistance |
+🧩 Core Modules
+
+Module| Role| Key Capabilities
+User| General User| Account registration and login, salary management, expense tracking, budget planning, savings goals, financial dashboard, charts and AI-powered financial assistance.
+Admin| System Administrator| User account management, financial assistant management, analyst verification, monitoring assistance requests, managing system information and overseeing platform activities.
+Financial Assistant| Financial Analyst| Analyst registration, profile management, availability status, receiving user assistance requests, consultation booking and providing personalized financial guidance.
 
 ## AI Assistant
 
